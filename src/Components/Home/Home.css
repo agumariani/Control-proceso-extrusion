@@ -1,0 +1,64 @@
+/* Home.css */
+
+.home-container {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+    background-color: #f4f6f8;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.home-title {
+    margin-bottom: 20px;
+    color: #333;
+    font-weight: 600;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-input {
+    padding: 10px 12px;
+    font-size: 16px;
+    border: 1.8px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.form-input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.form-button {
+    padding: 14px;
+    font-size: 18px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.form-button:hover {
+    background-color: #0056b3;
+}
+
+.error-text {
+    color: #d93025;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.home-text {
+    margin-bottom: 20px;
+    color: #f57c00;
+    font-weight: 600;
+}

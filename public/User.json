@@ -1,0 +1,14 @@
+[
+    {
+        "username": "jcperez",
+        "password": "1234",
+        "name":"Juan Carlos Perez",
+        "role": "operario"
+    },
+    {
+        "username": "amariani",
+        "password": "1234",
+        "name":"Agustin Mariani",
+        "role": "supervisor"
+    }
+]
